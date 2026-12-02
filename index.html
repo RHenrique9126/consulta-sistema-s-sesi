@@ -192,6 +192,7 @@ table.l-cn .cond{display:block;font-weight:400;color:#5b6b85;font-size:7.8pt;mar
 .l-obs li{margin-bottom:1mm}
 .l-ass{display:grid;grid-template-columns:1fr 1fr;gap:14mm;margin-top:13mm;break-inside:avoid;page-break-inside:avoid}
 .l-ass div{border-top:1px solid #13284f;padding-top:1.2mm;text-align:center;font:700 9pt var(--f-txt)}
+.l-ass div.dt{border-top:0;padding-top:2.4mm}
 .l-ass small{display:block;font-weight:400;color:#5b6b85;font-size:8pt}
 .l-rod{display:flex;justify-content:space-between;gap:6mm;margin-top:7mm;border-top:.75pt solid #d6e0f0;padding-top:1.5mm;font-size:7.6pt;color:#5b6b85}
 .l-rod b{font:800 7.6pt var(--f-tit);color:#164194}
@@ -475,7 +476,7 @@ function render(a) {
     + '<h2 class="l-h1">4. CNAEs do estabelecimento e enquadramento</h2><table class="l-cn"><thead><tr><th style="width:16mm">Tipo</th><th style="width:17mm">CNAE</th><th>Descrição (IBGE, CNAE 2.3)</th><th style="width:8mm">GR</th><th style="width:13mm">FPAS</th><th style="width:21mm">SESI/SENAI</th><th style="width:28mm">Observação</th></tr></thead><tbody>' + linhas + '</tbody></table>'
     + '<h2 class="l-h1">5. Critérios e limitações</h2><ol class="l-obs">' + CRIT.map(t => '<li>' + esc(t) + '</li>').join('') + '</ol>'
     + (notas ? '<p class="l-just" style="margin-top:3mm"><b>Observações do avaliador:</b> ' + esc(notas) + '</p>' : '')
-    + '<div class="l-ass"><div>' + esc(av || ' ') + '<small>' + esc(cargo || 'Avaliado por') + '</small></div><div>' + esc(q.toLocaleDateString('pt-BR')) + '<small>Data</small></div></div>'
+    + '<div class="l-ass"><div>' + esc(av || ' ') + '<small>' + esc(cargo || 'Avaliado por') + '</small></div><div class="dt">' + esc(q.toLocaleDateString('pt-BR')) + '<small>Data</small></div></div>'
     + '<div class="l-rod"><span><b>Mercado · SESI Vilhena</b> · Elaborado por Eng. Raphael Henrique - CREA 15.317 D/RO</span><span>Classificação indicativa – conferir com a S-1020</span></div>';
 }
 ['avaliador', 'cargo', 'notas'].forEach(k => {
@@ -587,7 +588,7 @@ async function gerarPdf(a) {
   // assinaturas
   if (y > 297 - MB - 26) { doc.addPage(); cabecalho(); y = MT + 10; } else y += 15;
   const av = $('#avaliador').value.trim(), cargo = $('#cargo').value.trim(), cw = (W - 14) / 2;
-  draw('tinta'); doc.setLineWidth(0.3); doc.line(ML, y, ML + cw, y); doc.line(ML + cw + 14, y, 210 - ML, y);
+  draw('tinta'); doc.setLineWidth(0.3); doc.line(ML, y, ML + cw, y);
   doc.setFont('helvetica', 'bold'); doc.setFontSize(9); ink(); doc.text(av || ' ', ML + cw / 2, y + 4.2, { align: 'center' }); doc.text(q.toLocaleDateString('pt-BR'), ML + cw + 14 + cw / 2, y + 4.2, { align: 'center' });
   doc.setFont('helvetica', 'normal'); doc.setFontSize(8); ink('cinza'); doc.text(cargo || 'Avaliado por', ML + cw / 2, y + 8.3, { align: 'center' }); doc.text('Data', ML + cw + 14 + cw / 2, y + 8.3, { align: 'center' });
   // rodapé
