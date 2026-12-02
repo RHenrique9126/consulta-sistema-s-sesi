@@ -102,7 +102,7 @@ section.sec{padding-top:44px}
 .num::after{content:"";position:absolute;right:-8px;top:0;bottom:0;width:8px;background:var(--verde);transform:skewX(-14deg);z-index:-1}
 .rot{font:800 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
 .cab h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;margin-top:2px}
-.lead{font-size:18px;color:var(--ink-muted);max-width:720px;margin-top:-6px}
+.lead{font-size:18px;color:var(--ink-muted);max-width:720px;margin-top:-6px;text-align:justify;hyphens:auto}
 .acoes{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 18px}
 .acoes .info{font-size:13px;font-weight:600;color:var(--ink-muted)}
 .cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:16px 0}
@@ -110,20 +110,20 @@ section.sec{padding-top:44px}
 .card .ico{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;margin-bottom:12px}
 .card .ico svg{width:19px;height:19px}
 .card h4{font-size:17px;margin-bottom:6px;display:flex;gap:8px;align-items:center}
-.card p{font-size:14.5px;line-height:1.55;color:var(--ink-muted);margin:0}
+.card p{font-size:14.5px;line-height:1.55;color:var(--ink-muted);margin:0;text-align:justify;hyphens:auto}
 .card.sim .ico{background:var(--ok-soft);color:var(--ok)}.card.dep .ico{background:var(--warn-soft);color:var(--warn)}.card.nao .ico{background:var(--bad-soft);color:var(--bad)}
 .ideia{position:relative;overflow:hidden;background:var(--surface-raised);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 34px;margin:18px 0;box-shadow:var(--shadow-card)}
 .ideia::before{content:"";position:absolute;left:-6px;top:0;bottom:0;width:18px;background:var(--verde);transform:skewX(-14deg)}
 .ideia .r{font:800 12px var(--f-tit);letter-spacing:.14em;text-transform:uppercase;color:var(--ok);margin-bottom:4px}
 .ideia p{margin:0;font-size:17px;font-weight:600}
 .atencao{display:flex;gap:12px;background:var(--warn-soft);border:1px solid rgba(242,140,40,.4);border-radius:12px;padding:14px 16px;font-size:15px}
-.atencao svg{width:18px;height:18px;color:var(--laranja);margin-top:3px}.atencao b{color:var(--warn)}.atencao p{margin:0}
+.atencao svg{width:18px;height:18px;color:var(--laranja);margin-top:3px}.atencao b{color:var(--warn)}.atencao p{margin:0;text-align:justify;hyphens:auto}
 .faq details{background:var(--surface-raised);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
 .faq summary{cursor:pointer;padding:13px 16px;font:700 16px var(--f-tit);list-style:none;display:flex;justify-content:space-between;gap:12px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";font:900 20px/1 var(--f-tit);color:var(--accent)}
 .faq details[open] summary::after{content:"–"}
-.faq .r{padding:0 16px 14px;font-size:15px;color:var(--ink-muted)}
+.faq .r{padding:0 16px 14px;font-size:15px;color:var(--ink-muted);text-align:justify;hyphens:auto}
 .faq .r p:last-child{margin:0}
 .linkbtn{background:none;border:0;color:var(--accent);font:700 14px var(--f-tit);cursor:pointer;padding:4px 0;margin-bottom:8px}
 /* base */
@@ -145,7 +145,8 @@ section.sec{padding-top:44px}
 /* ---------- folha A4 (papel claro nos dois temas) ---------- */
 .mesa{overflow-x:auto;padding:6px 0 14px}
 .folha{width:210mm;min-height:297mm;margin:0 auto;background:#fff;color:#13284f;box-shadow:0 20px 50px rgba(8,26,66,.22);padding:18mm 18mm 16mm;border-radius:4px}
-#laudo{font:10pt/1.42 var(--f-txt);color:#13284f}
+#laudo{font:10pt/1.45 var(--f-txt);color:#13284f;hyphens:auto;-webkit-hyphens:auto}
+#laudo p,#laudo li{text-align:justify;text-wrap:pretty}
 #laudo .vazio{display:grid;place-items:center;text-align:center;min-height:240mm;color:#5b6b85}
 #laudo .vazio svg{width:44px;height:44px;color:#164194;margin:0 auto 12px}
 #laudo .vazio h3{font:800 18pt var(--f-tit);color:#164194;margin-bottom:6px}
@@ -154,7 +155,7 @@ section.sec{padding-top:44px}
 .l-top img{height:9mm;width:auto}
 .l-tit{margin:9mm 0 1mm;font:900 22pt/1.05 var(--f-tit);color:#164194;letter-spacing:-.01em}
 .l-sub{font:600 10pt var(--f-txt);color:#5b6b85}
-.l-res{position:relative;overflow:hidden;border-radius:6px;margin:6mm 0 2mm;padding:4mm 5mm 4mm 9mm;border:1px solid}
+.l-res{position:relative;overflow:hidden;border-radius:6px;margin:6mm 0 0;padding:4mm 5mm 4mm 9mm;border:1px solid}
 .l-res::before{content:"";position:absolute;left:-2mm;top:0;bottom:0;width:5mm;transform:skewX(-14deg)}
 .l-res .r{font:900 12.5pt var(--f-tit);letter-spacing:.02em;margin-bottom:1mm;display:flex;gap:2mm;align-items:center}
 .l-res .r svg{width:11pt;height:11pt}
@@ -163,13 +164,13 @@ section.sec{padding-top:44px}
 .l-res.warn{background:#fdf0e2;border-color:#f3cf9f}.l-res.warn::before{background:#f28c28}.l-res.warn .r{color:#a5530a}
 .l-res.bad{background:#fbe9e7;border-color:#f1bdb7}.l-res.bad::before{background:#b3261e}.l-res.bad .r{color:#b3261e}
 .l-alerta{font-weight:800;color:#b3261e;font-size:9pt;margin:1mm 0 0}
-.l-h1{display:flex;align-items:center;gap:3mm;font:800 12.5pt var(--f-tit);color:#164194;margin:7mm 0 2.5mm}
+.l-h1{display:flex;align-items:center;gap:3mm;font:800 12.5pt/1.2 var(--f-tit);color:#164194;margin:7mm 0 3mm}
 .l-h1::before{content:"";width:5mm;height:3mm;background:#68b42e;transform:skewX(-14deg);flex:none}
 .l-ident{display:grid;grid-template-columns:30mm 1fr 27mm 1fr;border-top:1px solid #d6e0f0}
 .l-ident div{padding:1.4mm 2mm;border-bottom:1px solid #d6e0f0;font-size:9pt}
 .l-ident .k{font:800 7.6pt var(--f-tit);letter-spacing:.08em;text-transform:uppercase;color:#5b6b85;padding-top:1.9mm}
 .l-ident .w{grid-column:span 3}
-.l-just{font-size:9.5pt;margin:0 0 2mm}
+.l-just{font-size:9.5pt;margin:0 0 2.5mm}
 .l-cont{display:flex;flex-wrap:wrap;gap:2mm;align-items:center;font-size:8.5pt;color:#5b6b85}
 table.l-cn{width:100%;border-collapse:collapse;font-size:8.7pt;line-height:1.38}
 table.l-cn th{background:#eef3fb;color:#5b6b85;font:800 7.6pt var(--f-tit);letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:2mm 1.6mm;border-bottom:1px solid #d6e0f0}
@@ -187,9 +188,11 @@ table.l-cn .cond{display:block;font-weight:400;color:#5b6b85;font-size:7.8pt;mar
 .l-grn::after{content:"";position:absolute;right:-2.2mm;top:0;bottom:0;width:2.2mm;background:#68b42e;transform:skewX(-14deg);z-index:-1}
 .l-grn b{display:block;font:900 26pt/1 var(--f-tit)}
 .l-grn span{display:block;font:800 6.6pt/1.25 var(--f-tit);letter-spacing:.08em;text-transform:uppercase;margin-top:1mm;color:#dce7fb}
-.l-gr p{margin:0 0 1.4mm;font-size:9.2pt}
-.l-obs{margin:0;padding-left:4.5mm;font-size:8.4pt;color:#13284f}
-.l-obs li{margin-bottom:1mm}
+.l-gr p{margin:0 0 1.6mm;font-size:9.5pt}
+.l-quebra{position:relative;margin:9mm -18mm 7mm;border-top:1.5px dashed #b7c6e2}
+.l-quebra span{position:absolute;right:18mm;top:-3.2mm;background:#fff;padding:0 2mm;font:800 7pt var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:#5b6b85}
+.l-obs{margin:0;padding-left:4.5mm;font-size:9pt;line-height:1.45;color:#13284f}
+.l-obs li{margin-bottom:1.6mm;padding-left:1mm}
 .l-ass{display:grid;grid-template-columns:1fr 1fr;gap:14mm;margin-top:13mm;break-inside:avoid;page-break-inside:avoid}
 .l-ass div{border-top:1px solid #13284f;padding-top:1.2mm;text-align:center;font:700 9pt var(--f-txt)}
 .l-ass div.dt{border-top:0;padding-top:2.4mm}
@@ -201,7 +204,7 @@ footer{position:relative;overflow:hidden;isolation:isolate;background:var(--azul
 footer .lam{position:absolute;right:12%;top:-20%;bottom:-20%;width:160px;background:var(--verde);opacity:.15;transform:skewX(-14deg);z-index:-1}
 footer .in{padding-block:40px;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between}
 footer img{height:28px;width:auto;margin-bottom:12px}
-footer .nota{max-width:480px;font-size:13px;line-height:1.55}
+footer .nota{max-width:480px;font-size:13px;line-height:1.55;text-align:justify;hyphens:auto}
 footer b{color:#fff;font-family:var(--f-tit)}
 footer .pessoas{display:flex;gap:28px;flex-wrap:wrap}footer .pessoas p{margin:0}footer .em{color:var(--verde-claro)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -212,7 +215,9 @@ footer .pessoas{display:flex;gap:28px;flex-wrap:wrap}footer .pessoas p{margin:0}
 @media (max-width:960px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero h1{max-width:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.hero .foto{width:100%;opacity:.28;clip-path:none}.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.busca{flex-direction:column}.duo{grid-template-columns:1fr}.hero .lam.a,.hero .lam.b{right:8%}}
 @media print{
-  @page{size:A4 portrait;margin:18mm 18mm 16mm}
+  @page{size:A4 portrait;margin:18mm 18mm 18mm;@bottom-right{content:"Página " counter(page) " de " counter(pages);font:600 8pt "Nunito Sans","Segoe UI",Arial,sans-serif;color:#5b6b85}}
+  .l-quebra{display:none}
+  .l-p2{break-before:page;page-break-before:always;margin-top:0}
   body{background:#fff}
   .hero,.acoes,.cab,.sec:not(#s-relatorio),footer{display:none!important}
   main,section.sec{padding:0!important;max-width:none}
@@ -473,7 +478,8 @@ function render(a) {
     + tagH('SIM').replace('Recolhe', a.cont.SIM + ' recolhe') + tagH('DEPENDE').replace('Depende', a.cont.DEPENDE + ' depende') + tagH('NÃO').replace('Não recolhe', a.cont['NÃO'] + ' não recolhe')
     + '<span>de ' + a.todas.length + ' CNAE(s) do cadastro</span></div>'
     + '<h2 class="l-h1">3. Grau de risco (NR-04)</h2><div class="l-gr"><div class="l-grn"><b>' + esc(a.grPrin || '—') + '</b><span>Grau de risco<br>da atividade principal</span></div><div>' + textoGR(a).map(t => '<p>' + esc(t) + '</p>').join('') + '</div></div>'
-    + '<h2 class="l-h1">4. CNAEs do estabelecimento e enquadramento</h2><table class="l-cn"><thead><tr><th style="width:16mm">Tipo</th><th style="width:17mm">CNAE</th><th>Descrição (IBGE, CNAE 2.3)</th><th style="width:8mm">GR</th><th style="width:13mm">FPAS</th><th style="width:21mm">SESI/SENAI</th><th style="width:28mm">Observação</th></tr></thead><tbody>' + linhas + '</tbody></table>'
+    + '<div class="l-quebra" aria-hidden="true"><span>Página 2</span></div>'
+    + '<h2 class="l-h1 l-p2">4. CNAEs do estabelecimento e enquadramento</h2><table class="l-cn"><thead><tr><th style="width:16mm">Tipo</th><th style="width:17mm">CNAE</th><th>Descrição (IBGE, CNAE 2.3)</th><th style="width:8mm">GR</th><th style="width:13mm">FPAS</th><th style="width:21mm">SESI/SENAI</th><th style="width:28mm">Observação</th></tr></thead><tbody>' + linhas + '</tbody></table>'
     + '<h2 class="l-h1">5. Critérios e limitações</h2><ol class="l-obs">' + CRIT.map(t => '<li>' + esc(t) + '</li>').join('') + '</ol>'
     + (notas ? '<p class="l-just" style="margin-top:3mm"><b>Observações do avaliador:</b> ' + esc(notas) + '</p>' : '')
     + '<div class="l-ass"><div>' + esc(av || ' ') + '<small>' + esc(cargo || 'Avaliado por') + '</small></div><div class="dt">' + esc(q.toLocaleDateString('pt-BR')) + '<small>Data</small></div></div>'
@@ -517,6 +523,23 @@ async function gerarPdf(a) {
   const fill = c => doc.setFillColor(...C[c]), draw = c => doc.setDrawColor(...C[c]), ink = c => doc.setTextColor(...C[c || 'tinta']);
   const lamina = (x0, y0, w, h, cor) => { fill(cor); const s = h * 0.2493; doc.lines([[w, 0], [-s, h], [-w, 0]], x0 + s, y0, [1, 1], 'F', true); };
   const logo = await logoParaPng();
+  const LH = 1.45, GAP = 1.8;                         // entrelinha e espaço entre parágrafos (mm)
+  doc.setLineHeightFactor(LH);
+  const alt = (n, pt) => n * pt * LH * 25.4 / 72;   // altura de n linhas em mm
+  // parágrafo justificado (a última linha fica alinhada à esquerda); quebra de página se não couber
+  const para = (t, x0, y0, w, pt, quebra = true) => {
+    doc.setFontSize(pt); const ls = doc.splitTextToSize(t, w);
+    if (quebra && y0 + alt(ls.length, pt) > 297 - MB) { doc.addPage(); cabecalho(); y0 = MT; }
+    const base = pt * 25.4 / 72 * 0.8;
+    doc.setFont('helvetica', 'normal'); doc.setFontSize(pt); ink();
+    ls.forEach((ln, i) => {
+      const yl = y0 + base + alt(i, pt), pal = ln.trim().split(/\s+/);
+      if (i === ls.length - 1 || pal.length < 2) { doc.text(ln.trim(), x0, yl); return; }   // última linha: alinhada à esquerda
+      const larg = pal.reduce((sm, p) => sm + doc.getTextWidth(p), 0), esp = (w - larg) / (pal.length - 1);
+      let xp = x0; pal.forEach(p => { doc.text(p, xp, yl); xp += doc.getTextWidth(p) + esp; });
+    });
+    return y0 + alt(ls.length, pt);
+  };
   const cabecalho = () => {
     doc.setFont('helvetica', 'bold'); doc.setFontSize(7.5); ink('cinza'); doc.setCharSpace(0.6); doc.text('SESI · SISTEMA S DA INDÚSTRIA', ML, 13.5); doc.setCharSpace(0);
     if (logo) doc.addImage(logo.src, 'PNG', 210 - ML - 30, 9, 30, 30 * logo.r); else { doc.setFontSize(14); ink('azul'); doc.text('SESI', 210 - ML, 14, { align: 'right' }); }
@@ -525,18 +548,19 @@ async function gerarPdf(a) {
   cabecalho();
   let y = MT + 4;
   doc.setFont('helvetica', 'bold'); doc.setFontSize(20); ink('azul');
-  const tl = doc.splitTextToSize('Relatório de enquadramento no Sistema S da Indústria', W); doc.text(tl, ML, y); y += tl.length * 7.6;
+  const tl = doc.splitTextToSize('Relatório de enquadramento no Sistema S da Indústria', W); tl.forEach((t, i) => doc.text(t, ML, y + i * 8.2)); y += (tl.length - 1) * 8.2 + 6.5;
   doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5); ink('cinza');
   doc.text('CNPJ ' + mascara(d.cnpj || '') + ' · consulta em ' + q.toLocaleDateString('pt-BR') + ' às ' + q.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }), ML, y); y += 5;
   // resultado (caixa com faixa inclinada)
   const [bg, fg] = a.cor === 'ok' ? ['okS', 'ok'] : a.cor === 'warn' ? ['warnS', 'warn'] : ['badS', 'bad'];
-  doc.setFontSize(9.5); const fr = doc.splitTextToSize(a.frase, W - 14); const hR = 11 + fr.length * 4.3;
+  doc.setFontSize(9.5); const fr = doc.splitTextToSize(a.frase, W - 14); const hR = 13 + alt(fr.length, 9.5);
   fill(bg); doc.roundedRect(ML, y, W, hR, 1.5, 1.5, 'F');
   lamina(ML - 1, y, 5, hR, a.cor === 'ok' ? 'verde' : a.cor === 'warn' ? 'laranja' : 'bad');
   doc.setFont('helvetica', 'bold'); doc.setFontSize(12.5); ink(fg); doc.text(a.rot.toUpperCase(), ML + 9, y + 6.8);
-  doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5); ink(); doc.text(fr, ML + 9, y + 12); y += hR + 2;
-  if (d.situacao_cadastral && d.situacao_cadastral !== 'Ativa') { doc.setFont('helvetica', 'bold'); doc.setFontSize(9); ink('bad'); doc.text('Atenção: situação cadastral ' + String(d.situacao_cadastral).toUpperCase() + '.', ML, y + 3.5); y += 5.5; }
-  const h1 = t => { if (y > 297 - MB - 18) { doc.addPage(); cabecalho(); y = MT; } y += 5; lamina(ML, y - 3.1, 5, 3, 'verde'); doc.setFont('helvetica', 'bold'); doc.setFontSize(12.5); ink('azul'); doc.text(t, ML + 7.5, y); y += 3.5; };
+  doc.setFont('helvetica', 'normal'); ink(); para(a.frase, ML + 9, y + 9.3, W - 14, 9.5, false); y += hR;
+  if (d.situacao_cadastral && d.situacao_cadastral !== 'Ativa') { doc.setFont('helvetica', 'bold'); doc.setFontSize(9); ink('bad'); doc.text('Atenção: situação cadastral ' + String(d.situacao_cadastral).toUpperCase() + '.', ML, y + 4.5); y += 6; }
+  // título de seção: 8 mm acima, 4 mm abaixo, em todas as seções
+  const h1 = t => { if (y > 297 - MB - 22) { doc.addPage(); cabecalho(); y = MT - 4; } y += 8; lamina(ML, y - 3.1, 5, 3, 'verde'); doc.setFont('helvetica', 'bold'); doc.setFontSize(12.5); ink('azul'); doc.text(t, ML + 7.5, y); y += 4; };
   const tbase = { theme: 'plain', margin: { left: ML, right: ML, top: MT, bottom: MB }, didDrawPage: () => cabecalho(),
     styles: { font: 'helvetica', fontSize: 8.6, cellPadding: { top: 1.5, bottom: 1.5, left: 1.6, right: 1.6 }, textColor: C.tinta, lineColor: C.line, overflow: 'linebreak' },
     didDrawCell: h => { if (h.section !== 'head' && h.column.index === 0) { draw('line'); doc.setLineWidth(0.26); doc.line(ML, h.cell.y + h.cell.height, 210 - ML, h.cell.y + h.cell.height); } } };
@@ -551,25 +575,25 @@ async function gerarPdf(a) {
     [K('Natureza jurídica'), V(d.natureza_juridica), K('Porte'), V(d.porte_empresa)],
     [K('Simples Nacional'), V(x.simp), K('MEI'), V(x.mei)],
     [K('Endereço'), V(x.end, 3)], [K('Município/UF'), V(x.mun), K('Base da Receita'), V(data(d.updated_at))] ] });
-  y = doc.lastAutoTable.finalY + 2;
+  y = doc.lastAutoTable.finalY;
   // 2. avaliação
   h1('2. Avaliação');
-  doc.setFont('helvetica', 'normal'); doc.setFontSize(9.3); ink();
-  const jl = doc.splitTextToSize(a.just || '', W); doc.text(jl, ML, y + 3); y += jl.length * 4.1 + 2;
+  doc.setFont('helvetica', 'normal'); ink(); y = para(a.just || '', ML, y, W, 9.5) + 2.6;
   let xx = ML; doc.setFontSize(8); doc.setFont('helvetica', 'bold');
   [['SIM', a.cont.SIM + ' recolhe'], ['DEPENDE', a.cont.DEPENDE + ' depende'], ['NÃO', a.cont['NÃO'] + ' não recolhe']].forEach(([k, t]) => {
     const w = doc.getTextWidth(t) + 5; fill(TAGC[k][0]); doc.roundedRect(xx, y, w, 5, 1, 1, 'F'); ink(TAGC[k][1]); doc.text(t, xx + 2.5, y + 3.5); xx += w + 2.5; });
-  doc.setFont('helvetica', 'normal'); ink('cinza'); doc.text('de ' + a.todas.length + ' CNAE(s) do cadastro', xx + 1, y + 3.5); y += 7;
+  doc.setFont('helvetica', 'normal'); ink('cinza'); doc.text('de ' + a.todas.length + ' CNAE(s) do cadastro', xx + 1, y + 3.5); y += 5;
   // 3. grau de risco
   h1('3. Grau de risco (NR-04)');
   { const bw = 30, bh = 17, s = bh * 0.2493; fill('azul'); doc.lines([[bw, 0], [-s, bh], [-bw, 0]], ML + s, y, [1, 1], 'F', true);
     lamina(ML + bw - 0.4, y, 2.2, bh, 'verde');
     doc.setFont('helvetica', 'bold'); doc.setFontSize(24); doc.setTextColor(255); doc.text(String(a.grPrin || '—'), ML + bw / 2 + s / 2, y + 9.5, { align: 'center' });
     doc.setFontSize(5.6); doc.setTextColor(220, 231, 251); doc.text(['GRAU DE RISCO DA', 'ATIVIDADE PRINCIPAL'], ML + bw / 2 + s / 2, y + 12.8, { align: 'center' });
-    doc.setFont('helvetica', 'normal'); doc.setFontSize(9); ink(); let yy = y + 3;
-    textoGR(a).forEach(t => { const ls = doc.splitTextToSize(t, W - bw - 10); doc.text(ls, ML + bw + 8, yy); yy += ls.length * 3.9 + 1.2; });
-    y = Math.max(y + bh, yy - 2) + 2; }
-  // 4. CNAEs
+    doc.setFont('helvetica', 'normal'); ink(); let yy = y;
+    textoGR(a).forEach(t => { yy = para(t, ML + bw + 8, yy, W - bw - 8, 9.5, false) + GAP; });
+    y = Math.max(y + bh, yy - GAP); }
+  // 4. CNAEs — sempre em nova página (página 1 vai até a seção 3)
+  doc.addPage(); cabecalho(); y = MT - 4;
   h1('4. CNAEs do estabelecimento e enquadramento');
   doc.autoTable({ ...tbase, startY: y, rowPageBreak: 'avoid', showHead: 'everyPage',
     head: [['TIPO', 'CNAE', 'DESCRIÇÃO (IBGE, CNAE 2.3)', 'GR', 'FPAS', 'SESI/SENAI', 'OBSERVAÇÃO']],
@@ -579,12 +603,20 @@ async function gerarPdf(a) {
     didParseCell: h => { if (h.section !== 'body') return; const l = a.todas[h.row.index];
       if (l.tipo === 'Principal') { h.cell.styles.fontStyle = 'bold'; h.cell.styles.fillColor = C.sunk; }
       if (h.column.index === 5 && TAGC[l.cls]) { h.cell.styles.fillColor = C[TAGC[l.cls][0]]; h.cell.styles.textColor = C[TAGC[l.cls][1]]; } } });
-  y = doc.lastAutoTable.finalY + 2;
-  // 5. critérios
+  y = doc.lastAutoTable.finalY;
+  // 5. critérios — a seção e as assinaturas ficam juntas na mesma página
+  { doc.setFontSize(9); const nt = $('#notas').value.trim();
+    const need = 12 + CRIT.reduce((sm, t) => sm + alt(doc.splitTextToSize(t, W - 5).length, 9) + GAP, 0) + (nt ? alt(doc.splitTextToSize('Observações do avaliador: ' + nt, W).length, 9) + GAP : 0) + 30;
+    if (y + need > 297 - MB && need < 297 - MB - MT) { doc.addPage(); cabecalho(); y = MT - 4; } }
   h1('5. Critérios e limitações');
-  const crit = CRIT.map((t, i) => (i + 1) + '. ' + t); const notas = $('#notas').value.trim(); if (notas) crit.push('Observações do avaliador: ' + notas);
-  doc.setFont('helvetica', 'normal'); doc.setFontSize(8.4); ink();
-  crit.forEach(t => { const ls = doc.splitTextToSize(t, W); if (y + ls.length * 3.7 > 297 - MB) { doc.addPage(); cabecalho(); y = MT; } doc.text(ls, ML, y + 3); y += ls.length * 3.7 + 1.4; });
+  const crit = CRIT.map((t, i) => [(i + 1) + '.', t]); const notas = $('#notas').value.trim(); if (notas) crit.push(['', 'Observações do avaliador: ' + notas]);
+  doc.setFont('helvetica', 'normal'); ink();
+  crit.forEach(([num, t]) => {
+    doc.setFontSize(9); const n = doc.splitTextToSize(t, W - 5).length;
+    if (y + alt(n, 9) > 297 - MB) { doc.addPage(); cabecalho(); y = MT; }
+    if (num) { doc.setFont('helvetica', 'normal'); doc.setFontSize(9); ink(); doc.text(num, ML, y + 9 * 25.4 / 72 * 0.8); }
+    y = para(t, num ? ML + 5 : ML, y, num ? W - 5 : W, 9, false) + GAP;
+  });
   // assinaturas
   if (y > 297 - MB - 26) { doc.addPage(); cabecalho(); y = MT + 10; } else y += 15;
   const av = $('#avaliador').value.trim(), cargo = $('#cargo').value.trim(), cw = (W - 14) / 2;
@@ -596,8 +628,8 @@ async function gerarPdf(a) {
   for (let i = 1; i <= n; i++) {
     doc.setPage(i); draw('line'); doc.setLineWidth(0.26); doc.line(ML, 297 - 14, 210 - ML, 297 - 14);
     doc.setFontSize(7.3); doc.setFont('helvetica', 'bold'); ink('azul'); doc.text('Mercado · SESI Vilhena', ML, 297 - 10);
-    doc.setFont('helvetica', 'normal'); ink('cinza'); doc.text('· Relatório de enquadramento · CNPJ ' + mascara(d.cnpj || '') + ' · classificação indicativa', ML + doc.getTextWidth('Mercado · SESI Vilhena') + 1.5, 297 - 10);
-    doc.setFont('helvetica', 'bold'); ink('azul'); doc.text(i + ' / ' + n, 210 - ML, 297 - 10, { align: 'right' });
+    doc.setFont('helvetica', 'normal'); ink('cinza'); doc.text('· Relatório de enquadramento · CNPJ ' + mascara(d.cnpj || ''), ML + doc.getTextWidth('Mercado · SESI Vilhena') + 1.5, 297 - 10);
+    doc.setFont('helvetica', 'bold'); ink('azul'); doc.text('Página ' + i + ' de ' + n, 210 - ML, 297 - 10, { align: 'right' });
   }
   const nome = 'Enquadramento_SistemaS_' + (d.cnpj || 'cnpj') + '_' + q.toISOString().slice(0, 10) + '.pdf';
   doc.save(nome); return nome;
